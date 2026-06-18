@@ -1,0 +1,9 @@
+.app {
+  display: flex;
+  justify-content: center;
+  padding: 25px;
+}
+
+.editor {
+  outline: 1px solid #c4c7c5;
+}
